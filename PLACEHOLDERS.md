@@ -16,7 +16,7 @@ When you replace a value, delete the word `PLACEHOLDER` from it (and from the `_
 | --- | --- | --- |
 | `WHATSAPP_NUMBER` | `6285156863511` (done) | |
 | `INSTAGRAM_HANDLE` | `yuanfen.bridge` (done) | |
-| `CONTACT_EMAIL` | `norikakhosiwa238@gmail.com` (done) | |
+| `CONTACT_EMAIL` | `yuanfenbridge@gmail.com` (done) | |
 | `WECHAT_ID` | `Norika8989` (done) | |
 | `THREADS_HANDLE` | `yuanfen.bridge` (done) | |
 | `RESPONSE_TIME` | `PLACEHOLDER response time ...` | How fast you reply, in English and Indonesian, e.g. `24 hours` / `24 jam`. Shown on the confirmation page |

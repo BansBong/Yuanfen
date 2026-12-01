@@ -15,7 +15,7 @@ export const WHATSAPP_NUMBER = "6285156863511";
 export const INSTAGRAM_HANDLE = "yuanfen.bridge";
 
 /** Public contact email. */
-export const CONTACT_EMAIL = "norikakhosiwa238@gmail.com";
+export const CONTACT_EMAIL = "yuanfenbridge@gmail.com";
 
 /** Other contact channels. Hidden in the UI while a value is a placeholder. */
 export const WECHAT_ID = "Norika8989";
